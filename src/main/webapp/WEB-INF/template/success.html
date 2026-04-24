@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Thao tác thành công</title>
+</head>
+<body>
+<div layout:fragment="content">
+    <div class="card" style="text-align: center;">
+        <div style="font-size: 4rem; color: var(--secondary-color); margin-bottom: 1rem;">✅</div>
+        <h2>Thao tác thành công!</h2>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Dữ liệu đã được hệ thống ghi nhận.</p>
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+            <a th:href="@{/dashboard}" style="text-decoration: none;">
+                <button style="width: auto;">Về Dashboard</button>
+            </a>
+            <a th:href="@{/merchant/food/add}" style="text-decoration: none;">
+                <button class="btn-secondary" style="width: auto;">Thêm món khác</button>
+            </a>
+        </div>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title layout:title-pattern="$CONTENT_TITLE - RikkeiFood">RikkeiFood</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Main CSS -->
+    <link rel="stylesheet" th:href="@{/resources/css/style.css}">
+</head>
+<body>
+
+<nav>
+    <a th:href="@{/dashboard}" class="nav-brand">RikkeiFood</a>
+    <div class="nav-links">
+        <a th:href="@{/dashboard}">Dashboard</a>
+        <a th:href="@{/merchant/food/add}">Thêm Food</a>
+        <a th:href="@{/merchant/dish/add}">Thêm Món</a>
+        <a th:href="@{/merchant/dish/search}">Tìm Món</a>
+        <a th:href="@{/merchant/update-profile}">Cửa hàng</a>
+    </div>
+</nav>
+
+<div class="main-container">
+    <div layout:fragment="content">
+        <!-- Content will be injected here -->
+    </div>
+</div>
+
+<footer>
+    <div style="text-align: center; padding: 2rem; color: var(--text-muted); font-size: 0.875rem;">
+        &copy; 2024 RikkeiFood Management System
+    </div>
+</footer>
+
+</body>
+</html>

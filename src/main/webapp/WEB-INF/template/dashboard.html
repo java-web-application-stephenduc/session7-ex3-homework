@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org"
+      xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+      layout:decorate="~{layout}">
+<head>
+    <title>Dashboard</title>
+</head>
+<body>
+<div layout:fragment="content">
+    <div class="card">
+        <h1>Chào mừng đến với RikkeiFood</h1>
+        <p style="color: var(--text-muted); margin-bottom: 2rem;">Hệ thống quản lý thực đơn dành cho nhà hàng.</p>
+
+        <div class="grid">
+            <div class="dashboard-stat">
+                <div class="stat-value">24</div>
+                <div class="stat-label">Món ăn</div>
+            </div>
+            <div class="dashboard-stat">
+                <div class="stat-value">12</div>
+                <div class="stat-label">Danh mục</div>
+            </div>
+            <div class="dashboard-stat" style="background: var(--primary-color); color: white;">
+                <div class="stat-value" style="color: white;">OPEN</div>
+                <div class="stat-label" style="color: rgba(255,255,255,0.8);">Trạng thái</div>
+            </div>
+        </div>
+
+        <div style="margin-top: 3rem;">
+            <h3>Thao tác nhanh</h3>
+            <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+                <a th:href="@{/merchant/food/add}" class="card" style="text-align: center; text-decoration: none; padding: 1.5rem; transition: transform 0.2s;">
+                    <div style="font-weight: 600; color: var(--text-main);">Thêm Food mới</div>
+                </a>
+                <a th:href="@{/merchant/dish/add}" class="card" style="text-align: center; text-decoration: none; padding: 1.5rem; transition: transform 0.2s;">
+                    <div style="font-weight: 600; color: var(--text-main);">Thêm Món mới</div>
+                </a>
+                <a th:href="@{/merchant/dish/search}" class="card" style="text-align: center; text-decoration: none; padding: 1.5rem; transition: transform 0.2s;">
+                    <div style="font-weight: 600; color: var(--text-main);">Tìm kiếm</div>
+                </a>
+                <a th:href="@{/merchant/update-profile}" class="card" style="text-align: center; text-decoration: none; padding: 1.5rem; transition: transform 0.2s;">
+                    <div style="font-weight: 600; color: var(--text-main);">Cài đặt cửa hàng</div>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
